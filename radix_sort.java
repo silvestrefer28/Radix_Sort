@@ -38,5 +38,14 @@ public class radix_sort {
 
         for (int i = 0; i < arr.length; i++) {
             arr[i] = salida[i];
+                // Método principal Radix Sort
+    public static void radixSort(int[] arr) {
+        int max = getMax(arr);
+
+        for (int exp = 1; max / exp > 0; exp *= 10) {
+            countingSort(arr, exp);
+        }
+    }
+
         }
     }
