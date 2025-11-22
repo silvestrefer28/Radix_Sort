@@ -1,2 +1,0 @@
-Números ordenados con QuickSort:
-1 3 9 10 11 17 18 705 998 999 1025 1896 2098 2893 
